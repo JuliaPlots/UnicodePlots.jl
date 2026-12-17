@@ -86,7 +86,7 @@ Note: If you want to print the plot into a file but have monospace issues with y
 
 ## Saving figures
 
-Saving plots as `png` or `txt` files using the `savefig` command is supported (saving as `png` is experimental and requires `import FreeType, FileIO` before loading `UnicodePlots`).
+Saving plots as `png` or `txt` files using the `savefig` command is supported (saving as `png` is experimental and requires `FreeType` and `FileIO` to be loaded, before or after `UnicodePlots`, and a `FileIO` png writer such as `ImageIO` to be installed).
 
 To recover the plot as a string with ansi color codes use `string(p; color=true)`.
 
