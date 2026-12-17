@@ -582,7 +582,10 @@ end
 """
     savefig(p, filename; color = false, kw...)
 
-Save the given plot to a `txt or `png` file.
+Save the given plot to a `txt` or `png` file.
+
+Saving to `png` requires `FreeType` and `FileIO` to be loaded (before or after `UnicodePlots`),
+and a `FileIO` png writer such as `ImageIO` to be installed.
 
 # Arguments - `txt`
 - `color::Bool = false`: output the ANSI color codes to the file.
