@@ -25,6 +25,7 @@ using StableRNGs
 using AllocCheck
 using StatsBase
 using Crayons
+using InlineStrings
 using Unitful
 
 include("fixes.jl")
