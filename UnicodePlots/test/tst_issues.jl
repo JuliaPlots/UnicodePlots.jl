@@ -133,4 +133,10 @@
             compact = true,
         ) isa Plot
     end
+
+    @testset "AbstractString title and labels (#423)" begin
+        s = String15("title")
+        @test lineplot([1, 2, 3], [2, 4, 1]; title = s, xlabel = s, ylabel = s) isa Plot
+        @test title(lineplot([1, 2, 3], [2, 4, 1]; title = s)) == "title"
+    end
 end
